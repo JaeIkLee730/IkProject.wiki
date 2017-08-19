@@ -1,4 +1,20 @@
-Welcome to the IkProject wiki!
-
 # jaeik 
---------
+
+## 두개
+### 세개
+
+- 1
+- 2
+- 3
+
+
+1. fdsf
+2. dfsf
+3. dfsd
+
+
+> 참고 안녕안녕
+
+*강조*
+
+**강조**
